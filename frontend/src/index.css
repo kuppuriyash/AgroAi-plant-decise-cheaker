@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nature-50: #f1f8f3;
+  --color-nature-100: #def0e2;
+  --color-nature-200: #bee0c8;
+  --color-nature-300: #91c8a4;
+  --color-nature-400: #5eaa79;
+  --color-nature-500: #3e8f5a;
+  --color-nature-600: #2e7246;
+  --color-nature-700: #265b39;
+  --color-nature-800: #21492f;
+  --color-nature-900: #1c3d28;
+  --color-nature-950: #0e2217;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  }
+}

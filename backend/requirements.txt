@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+# We will use tf.keras instead of full tensorflow if possible, or just mock it for simplicity here.
+# But standard is tensorflow for CNN .h5
+tensorflow
+python-multipart
+sqlalchemy
+pillow
